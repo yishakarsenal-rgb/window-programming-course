@@ -27,7 +27,7 @@ namespace Chapter4_Exercise4
             }
             finally
             {
-                Console.WriteLine("Array traversal finished.");
+                Console.WriteLine("finished.");
             }
             Console.ReadLine();
         }
