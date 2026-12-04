@@ -8,11 +8,11 @@ namespace problem1
         {
             try
             {
-                Console.Write("Enter the first number: ");
+                Console.Write("enter first number: ");
                 double num1 = double.Parse(Console.ReadLine());
-                Console.Write("Enter the second number: ");
+                Console.Write("enter the second number: ");
                 double num2 = double.Parse(Console.ReadLine());
-                Console.Write("Choose an operation (+, -, *, /): ");
+                Console.Write("choose an operation (+, -, *, /): ");
                 char operation = char.Parse(Console.ReadLine());
                 double result = 0;
                 switch (operation)
