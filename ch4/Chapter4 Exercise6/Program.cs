@@ -8,9 +8,9 @@ namespace Chapter4_Exercise6
         {
             try
             {
-                Console.Write("Enter miles driven: ");
+                Console.Write("enter miles driven: ");
                 double miles = Convert.ToDouble(Console.ReadLine());
-                Console.Write("Enter gallons used: ");
+                Console.Write("enter gallons used: ");
                 double gallons = Convert.ToDouble(Console.ReadLine());
                 if (gallons == 0)
                 {
