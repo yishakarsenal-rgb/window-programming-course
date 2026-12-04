@@ -8,11 +8,11 @@ namespace Chapter4_Exercise1
         {
             try
             {
-                Console.WriteLine("Inside try block: Executing task...");
+                Console.WriteLine("Inside try block");
             }
             finally
             {
-                Console.WriteLine("Inside finally block: Cleanup always executes!");
+                Console.WriteLine("Inside finally block");
             }
             Console.ReadKey();
         }
