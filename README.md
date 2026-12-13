@@ -167,7 +167,6 @@ This repository contains **54 standalone C# exercises** covering the core curric
 
 ### Prerequisites
 * [.NET SDK](https://dotnet.microsoft.com/download) (.NET 6.0 / 8.0 / 10.0)
-* [Microsoft Visual Studio](https://visualstudio.microsoft.com/) 
 
 ### 1. Clone the Repository
 ```bash
