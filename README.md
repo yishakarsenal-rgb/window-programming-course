@@ -163,9 +163,8 @@ This repository contains **54 standalone C# exercises** covering the core curric
 
 ---
 
-## Getting Started & How to Run
+## How to Run
 
-### Prerequisites
 
 ### 1. Clone the Repository
 ```bash
